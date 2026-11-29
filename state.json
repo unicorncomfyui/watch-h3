@@ -292,9 +292,9 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "5f0d863aa0c5",
-    "head_date": "2026-11-28T03:45:33Z",
-    "head_msg": "Revert \"Apply EXIF orientation in LoadImage regardless of the installed pyav\" (#18036)",
+    "head": "892d255e7ad4",
+    "head_date": "2026-11-29T14:49:48Z",
+    "head_msg": "[Partner Nodes] fix(image): decode result images with less memory (#18049)",
     "release": "v0.46.0",
     "release_date": "2026-11-18T22:55:32Z",
     "release_name": "v0.46.0"
@@ -324,12 +324,12 @@
     "release_name": "v2.2.0-windows.post6"
   },
   "gh/h3-motion-context": {
-    "head": "518c083d11d8",
-    "head_date": "2026-10-18T04:17:52Z",
-    "head_msg": "Release 0.7.1",
-    "release": "v0.7.1",
-    "release_date": "2026-10-18T04:25:03Z",
-    "release_name": "v0.7.1 - Join Match auto, Refine Blend ramp, portable latents"
+    "head": "81f782e09f50",
+    "head_date": "2026-11-29T12:27:54Z",
+    "head_msg": "Example workflows: save Geiru drop as on, use core switch",
+    "release": "v0.8.0",
+    "release_date": "2026-11-29T12:35:54Z",
+    "release_name": "v0.8.0 - masked hold, Geiru drop, Chain Upscale"
   },
   "gh/h3-turbo": {
     "head": "4274783a23af",
@@ -349,16 +349,16 @@
     "sha256": "b344c8c52f6e4839"
   },
   "doc/minimax-api": {
-    "bytes": 322907,
-    "sha256": "907dc577c5e5c0a2"
+    "bytes": 322903,
+    "sha256": "4b17c36764e67624"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
       "pinned": "d47c93461903",
-      "behind": 473,
-      "head": "90a05c166c53cd62c53c263684de4bcb1fb9a90f",
-      "latest": "Fix defects of cm-cli, the Model Manager filter, requirements.txt rows, the Share setting and the de",
-      "code": 111,
+      "behind": 489,
+      "head": "055b9cd9b69a07d091521daf2f565e3936adbf8e",
+      "latest": "update DB",
+      "code": 113,
       "kind": "perf+fix+compat+feature",
       "why": [
         "Add BSAI-H3-MotionFix to custom node list (MiniMax H3 high-speed motion glitch/noise fix wizard)",
