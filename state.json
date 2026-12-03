@@ -292,17 +292,17 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "4648fda4ce59",
-    "head_date": "2026-12-01T23:57:29Z",
-    "head_msg": "chore: bump comfyui-workflow-templates to 0.11.124 (#18105)",
-    "release": "v0.46.0",
-    "release_date": "2026-11-18T22:55:32Z",
-    "release_name": "v0.46.0"
+    "head": "9e7bef501473",
+    "head_date": "2026-12-03T05:14:16Z",
+    "head_msg": "Fix potential regression with previous commit. (#18137)",
+    "release": "v0.47.0",
+    "release_date": "2026-12-02T04:46:26Z",
+    "release_name": "v0.47.0"
   },
   "gh/workflow-templates": {
-    "head": "a7fc73d64999",
-    "head_date": "2026-12-01T18:45:26Z",
-    "head_msg": "Release 0.11.124: OmniHuman 2.0, VEED Fabric H3 and Bria Upscale Exact templates (#1524)",
+    "head": "97181282ce28",
+    "head_date": "2026-12-02T15:46:43Z",
+    "head_msg": "Add Seedance 2.5 blockout to video template (#1526)",
     "release": "v0.11.124",
     "release_date": "2026-12-01T18:48:31Z",
     "release_name": "v0.11.124",
@@ -345,20 +345,20 @@
     "release_name": "Spectrum MiniMax H3 v0.2.30"
   },
   "doc/comfyui-h3": {
-    "bytes": 4085,
-    "sha256": "b344c8c52f6e4839"
+    "bytes": 20106,
+    "sha256": "6c3f328db98dd4cf"
   },
   "doc/minimax-api": {
-    "bytes": 324461,
-    "sha256": "bd85535f22cac30f"
+    "bytes": 324498,
+    "sha256": "40787a1830f99721"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
       "pinned": "d47c93461903",
-      "behind": 511,
-      "head": "c298bb3da5a2261edfac4d303863dd9d1e7ecd9d",
-      "latest": "A conflict in the Custom Nodes Manager counts only enabled nodepacks (#3273)",
-      "code": 117,
+      "behind": 517,
+      "head": "967de883db87b4da4be310b90b654d4f573adda7",
+      "latest": "The Version column no longer shows an older registry version as an update (#3364)",
+      "code": 123,
       "kind": "perf+fix+compat+feature",
       "why": [
         "Write cache files whole and age them by their last write (#3432)",
