@@ -292,9 +292,9 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "5df1b045e728",
-    "head_date": "2026-12-05T15:09:04Z",
-    "head_msg": "[Partner Nodes] feat(Bria): move Bria nodes to Comfy Router (#18236)",
+    "head": "237920dcce5b",
+    "head_date": "2026-12-06T13:09:13Z",
+    "head_msg": "[Partner Nodes] feat(Meshy): add meshy-7.5 model option (#18251)",
     "release": "v0.47.0",
     "release_date": "2026-12-02T04:46:26Z",
     "release_name": "v0.47.0"
@@ -324,12 +324,12 @@
     "release_name": "v2.2.0-windows.post6"
   },
   "gh/h3-motion-context": {
-    "head": "81f782e09f50",
-    "head_date": "2026-11-29T12:27:54Z",
-    "head_msg": "Example workflows: save Geiru drop as on, use core switch",
-    "release": "v0.8.0",
-    "release_date": "2026-11-29T12:35:54Z",
-    "release_name": "v0.8.0 - masked hold, Geiru drop, Chain Upscale"
+    "head": "a2bc9596aa5f",
+    "head_date": "2026-12-06T10:11:23Z",
+    "head_msg": "0.9.2: example workflows load the fl2va and ref2va checkpoints again.",
+    "release": "v0.9.2",
+    "release_date": "2026-12-06T10:11:33Z",
+    "release_name": "v0.9.2 - FL2VA and Ref2VA examples split again"
   },
   "gh/h3-turbo": {
     "head": "4274783a23af",
@@ -349,8 +349,8 @@
     "sha256": "6c3f328db98dd4cf"
   },
   "doc/minimax-api": {
-    "bytes": 324384,
-    "sha256": "999162c93f2f6823"
+    "bytes": 324380,
+    "sha256": "ffff3bb890b5d465"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
@@ -380,9 +380,9 @@
     },
     "kijai/ComfyUI-KJNodes": {
       "pinned": "35e595619376",
-      "behind": 80,
-      "head": "8b9eba82098afcde5bfbecad33835d8771595d09",
-      "latest": "Merge pull request #803 from SantaiSampaiSelesai/points-editor-max-resolution",
+      "behind": 81,
+      "head": "a0fc6e47bdb6dd7419fcee52f711b378f67142d4",
+      "latest": "Fix cycle error when a bypassed Get node feeds its own Set node (#804)",
       "code": 39,
       "kind": "perf+fix+compat+feature",
       "why": [
