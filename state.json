@@ -292,23 +292,23 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "9d1abc0aca81",
-    "head_date": "2026-12-09T19:19:52Z",
-    "head_msg": "Update workflow templates to v0.11.131 (#18332)",
+    "head": "eafa1ba138d1",
+    "head_date": "2026-12-10T20:53:49Z",
+    "head_msg": "Free sampler step tensors earlier (#18354)",
     "release": "v0.48.0",
     "release_date": "2026-12-09T20:37:32Z",
     "release_name": "v0.48.0"
   },
   "gh/workflow-templates": {
-    "head": "122c445307a8",
-    "head_date": "2026-12-09T18:33:55Z",
-    "head_msg": "chore(templates): rank the Ideogram 4.6 templates in the Image block (bump 0.11.131) (#1563)",
-    "release": "v0.11.131",
-    "release_date": "2026-12-09T18:37:20Z",
-    "release_name": "v0.11.131",
-    "file:templates/video_minimax_h3_i2v.json": "1ce62d6e81a4",
-    "file:templates/video_minimax_h3_r2v.json": "c64e95396311",
-    "file:templates/video_minimax_h3_t2v.json": "1c4f5cd33364"
+    "head": "4c11a13120e3",
+    "head_date": "2026-12-10T16:56:59Z",
+    "head_msg": "feat(templates): FLUX 3.1 Video: text, image and reference to video (bump 0.11.132) (#1568)",
+    "release": "v0.11.132",
+    "release_date": "2026-12-10T17:01:38Z",
+    "release_name": "v0.11.132",
+    "file:templates/video_minimax_h3_i2v.json": "82b9b0b80b73",
+    "file:templates/video_minimax_h3_r2v.json": "9b35a6f24bd9",
+    "file:templates/video_minimax_h3_t2v.json": "ac580ea05fea"
   },
   "gh/sageattention": {
     "head": "eed55afe8c32",
@@ -324,12 +324,12 @@
     "release_name": "v2.2.0-windows.post6"
   },
   "gh/h3-motion-context": {
-    "head": "a2bc9596aa5f",
-    "head_date": "2026-12-06T10:11:23Z",
-    "head_msg": "0.9.2: example workflows load the fl2va and ref2va checkpoints again.",
-    "release": "v0.9.2",
-    "release_date": "2026-12-06T10:11:33Z",
-    "release_name": "v0.9.2 - FL2VA and Ref2VA examples split again"
+    "head": "96cc4d768499",
+    "head_date": "2026-12-10T05:59:34Z",
+    "head_msg": "0.9.3: Chain Upscale keeps the model in RAM with Dynamic VRAM",
+    "release": "v0.9.3",
+    "release_date": "2026-12-10T05:59:42Z",
+    "release_name": "v0.9.3 - Chain Upscale keeps the model in RAM with Dynamic VRAM"
   },
   "gh/h3-turbo": {
     "head": "4274783a23af",
@@ -349,16 +349,16 @@
     "sha256": "6c3f328db98dd4cf"
   },
   "doc/minimax-api": {
-    "bytes": 320549,
-    "sha256": "243b9157bb3246a1"
+    "bytes": 325829,
+    "sha256": "94e6399ec30d76ce"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
       "pinned": "d47c93461903",
-      "behind": 556,
-      "head": "13da9f7c60227d653c51d1c140269203468ce1fd",
-      "latest": "bump version to 3.45",
-      "code": 134,
+      "behind": 562,
+      "head": "aa591a3fdee4c53024d11b69b117bb6e456ea933",
+      "latest": "Drop duplicate model-list entries for the same file and path (#3700)",
+      "code": 139,
       "kind": "perf+fix+compat+feature",
       "why": [
         "Write cache files whole and age them by their last write (#3432)",
@@ -380,9 +380,9 @@
     },
     "kijai/ComfyUI-KJNodes": {
       "pinned": "35e595619376",
-      "behind": 85,
-      "head": "9559aab63ed201d9ebc407fa3fe10261ebd97a93",
-      "latest": "Update ig46 builder",
+      "behind": 86,
+      "head": "2a64f592a9b27166642527dd42f759bc73431286",
+      "latest": "Add Ideogram4PromptWeight",
       "code": 40,
       "kind": "perf+fix+compat+feature",
       "why": [
