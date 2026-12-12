@@ -292,9 +292,9 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "35415aed11de",
-    "head_date": "2026-12-11T19:36:45Z",
-    "head_msg": "Increase loop_depth maximum from 3 to 20 in ace music nodes. (#18386)",
+    "head": "6e6edc6617ab",
+    "head_date": "2026-12-12T14:47:33Z",
+    "head_msg": "Support Direct3D-V3-1.1 (#18397)",
     "release": "v0.48.0",
     "release_date": "2026-12-09T20:37:32Z",
     "release_name": "v0.48.0"
@@ -324,9 +324,9 @@
     "release_name": "v2.2.0-windows.post6"
   },
   "gh/h3-motion-context": {
-    "head": "96cc4d768499",
-    "head_date": "2026-12-10T05:59:34Z",
-    "head_msg": "0.9.3: Chain Upscale keeps the model in RAM with Dynamic VRAM",
+    "head": "a3dcceab0329",
+    "head_date": "2026-12-12T20:43:38Z",
+    "head_msg": "Require a bug report form so issues cannot be opened blank.",
     "release": "v0.9.3",
     "release_date": "2026-12-10T05:59:42Z",
     "release_name": "v0.9.3 - Chain Upscale keeps the model in RAM with Dynamic VRAM"
@@ -349,8 +349,8 @@
     "sha256": "6c3f328db98dd4cf"
   },
   "doc/minimax-api": {
-    "bytes": 327410,
-    "sha256": "66a96dd6d63f3531"
+    "bytes": 318236,
+    "sha256": "cc82c5fa26cfe042"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
