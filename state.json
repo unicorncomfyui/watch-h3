@@ -292,9 +292,9 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "6e6edc6617ab",
-    "head_date": "2026-12-12T14:47:33Z",
-    "head_msg": "Support Direct3D-V3-1.1 (#18397)",
+    "head": "e9046258e6b3",
+    "head_date": "2026-12-13T21:06:18Z",
+    "head_msg": "Fix comfy kitchen attention crash on ace music model. (#18428)",
     "release": "v0.48.0",
     "release_date": "2026-12-09T20:37:32Z",
     "release_name": "v0.48.0"
@@ -349,8 +349,8 @@
     "sha256": "6c3f328db98dd4cf"
   },
   "doc/minimax-api": {
-    "bytes": 318236,
-    "sha256": "cc82c5fa26cfe042"
+    "bytes": 328038,
+    "sha256": "74598b7a9f16738c"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
