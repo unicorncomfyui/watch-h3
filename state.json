@@ -292,17 +292,17 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "ab484cc136ac",
-    "head_date": "2026-12-16T00:16:30Z",
-    "head_msg": "[Partner Nodes] feat(LTX): add Layout to Render and AlphaGen masks (#18478)",
+    "head": "4cd0211e4338",
+    "head_date": "2026-12-16T16:58:48Z",
+    "head_msg": "[Partner Nodes] feat(ByteDance): add Seed3D 3.0 nodes (#18504)",
     "release": "v0.49.0",
     "release_date": "2026-12-15T01:20:26Z",
     "release_name": "v0.49.0"
   },
   "gh/workflow-templates": {
-    "head": "d0e8a529073a",
-    "head_date": "2026-12-15T20:43:07Z",
-    "head_msg": "Add partner node templates: Meshy 7.5, VEED Fabric 2.0, LTX VFX, Nano Banana 3, Viggle and Recast Pr",
+    "head": "3cc915de39c4",
+    "head_date": "2026-12-16T16:00:33Z",
+    "head_msg": "Add Hi3D 3.0 templates, assets and covers (#1597)",
     "release": "v0.11.138",
     "release_date": "2026-12-15T20:45:12Z",
     "release_name": "v0.11.138",
@@ -349,16 +349,16 @@
     "sha256": "6c3f328db98dd4cf"
   },
   "doc/minimax-api": {
-    "bytes": 336009,
-    "sha256": "f652de72a0d19a3a"
+    "bytes": 334744,
+    "sha256": "5b139fede639eeba"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
       "pinned": "d47c93461903",
-      "behind": 598,
-      "head": "07b89ca515c29a2ee1f2fb735b96f9402430f76e",
-      "latest": "normalize_to_github_id: survive trailing-slash and ssh:// URL shapes (#3664)",
-      "code": 150,
+      "behind": 602,
+      "head": "1df51049cbdd60395f0668954008e1e883fd8b06",
+      "latest": "Give back the local changes of a nodepack when its update fails (#3750)",
+      "code": 151,
       "kind": "perf+fix+compat+feature",
       "why": [
         "Write cache files whole and age them by their last write (#3432)",
@@ -393,10 +393,10 @@
     },
     "rgthree/rgthree-comfy": {
       "pinned": "6b76ee6f2c5a",
-      "behind": 45,
-      "head": "1bdb2fd0c5a78626af5b3ad134d93146c592cf6a",
-      "latest": "bah, one more import cleanup.",
-      "code": 101,
+      "behind": 48,
+      "head": "274be266c91a00b99123230ba6b7cba210e48fd5",
+      "latest": "Check input for resource paths and replacement.",
+      "code": 103,
       "kind": "perf+fix+compat+feature",
       "why": [
         "Cache head branch for updating extensions from git.",
