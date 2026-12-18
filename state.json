@@ -292,17 +292,17 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "d54bc8caa78b",
-    "head_date": "2026-12-17T10:06:22Z",
-    "head_msg": "[Partner Nodes] feat(Quiver): add Arrow 2.5 models and Icon Set node (#18526)",
+    "head": "c4af008f71b4",
+    "head_date": "2026-12-18T10:47:05Z",
+    "head_msg": "[Partner Nodes] chore(Tencent): update Hy3D 3.6 price badges (#18541)",
     "release": "v0.49.0",
     "release_date": "2026-12-15T01:20:26Z",
     "release_name": "v0.49.0"
   },
   "gh/workflow-templates": {
-    "head": "1e877c8e3544",
-    "head_date": "2026-12-16T17:08:23Z",
-    "head_msg": "Release 0.11.139 (#1598)",
+    "head": "e52633be89a8",
+    "head_date": "2026-12-18T06:04:13Z",
+    "head_msg": "Use the end of the source clip for forward Seedance 2.5 extensions (#1606)",
     "release": "v0.11.139",
     "release_date": "2026-12-16T17:12:17Z",
     "release_name": "v0.11.139",
@@ -345,20 +345,20 @@
     "release_name": "Spectrum MiniMax H3 v0.2.30"
   },
   "doc/comfyui-h3": {
-    "bytes": 20106,
-    "sha256": "6c3f328db98dd4cf"
+    "bytes": 20087,
+    "sha256": "d06288fca93cc3e7"
   },
   "doc/minimax-api": {
-    "bytes": 297694,
-    "sha256": "d3567a71c9fd9c09"
+    "bytes": 298413,
+    "sha256": "84fdbdcaf7032a6b"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
       "pinned": "d47c93461903",
-      "behind": 603,
-      "head": "b10aa34f86330c69a60b86622031620aab84727b",
-      "latest": "Say that ComfyUI does not answer when a request of a click gets no answer (#3744)",
-      "code": 151,
+      "behind": 615,
+      "head": "3d70be6f4e3e0dfcbfcd89ba6f9df6f3247495d7",
+      "latest": "Merge pull request #3758 from wiltodelta/update-raiw-detector-desc",
+      "code": 152,
       "kind": "perf+fix+compat+feature",
       "why": [
         "Write cache files whole and age them by their last write (#3432)",
