@@ -292,17 +292,17 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "3345662d7ab1",
-    "head_date": "2026-12-19T02:20:40Z",
-    "head_msg": "Fix lora training issues on some models. (#18576)",
+    "head": "3c786618c44d",
+    "head_date": "2026-12-20T00:59:54Z",
+    "head_msg": "Fallback to conv2d if possible. It's faster on AMD and some Nvidia GPUs. (#18594)",
     "release": "v0.49.0",
     "release_date": "2026-12-15T01:20:26Z",
     "release_name": "v0.49.0"
   },
   "gh/workflow-templates": {
-    "head": "b6cb76fd3a58",
-    "head_date": "2026-12-18T17:51:27Z",
-    "head_msg": "Update workflow catalog for 0.11.142 (#1617)",
+    "head": "0805a5fd8701",
+    "head_date": "2026-12-19T14:32:38Z",
+    "head_msg": "fix(templates): clean LTX-2.3 negative prompts, add HF/ModelScope repo links, refresh localized desc",
     "release": "v0.11.142",
     "release_date": "2026-12-18T17:54:50Z",
     "release_name": "v0.11.142",
@@ -350,14 +350,14 @@
   },
   "doc/minimax-api": {
     "bytes": 298444,
-    "sha256": "75bd1c234ce9ed0f"
+    "sha256": "ffaf277637eade4c"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
       "pinned": "d47c93461903",
-      "behind": 615,
-      "head": "3d70be6f4e3e0dfcbfcd89ba6f9df6f3247495d7",
-      "latest": "Merge pull request #3758 from wiltodelta/update-raiw-detector-desc",
+      "behind": 617,
+      "head": "a1c0c22fdae991efaa55b91858cbaf79876cd2df",
+      "latest": "Pass a missing graph through in the loadGraphData wrapper (#3699)",
       "code": 152,
       "kind": "perf+fix+compat+feature",
       "why": [
