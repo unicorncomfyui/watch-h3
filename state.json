@@ -292,9 +292,9 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "3c786618c44d",
-    "head_date": "2026-12-20T00:59:54Z",
-    "head_msg": "Fallback to conv2d if possible. It's faster on AMD and some Nvidia GPUs. (#18594)",
+    "head": "1d52500c4fc7",
+    "head_date": "2026-12-21T12:45:52Z",
+    "head_msg": "[Partner Nodes] feat(MOSS): add MOSS Image node (#18564)",
     "release": "v0.49.0",
     "release_date": "2026-12-15T01:20:26Z",
     "release_name": "v0.49.0"
@@ -350,20 +350,20 @@
   },
   "doc/minimax-api": {
     "bytes": 298444,
-    "sha256": "ffaf277637eade4c"
+    "sha256": "aea7d7b2fdf8e3f0"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
       "pinned": "d47c93461903",
-      "behind": 617,
-      "head": "a1c0c22fdae991efaa55b91858cbaf79876cd2df",
-      "latest": "Pass a missing graph through in the loadGraphData wrapper (#3699)",
-      "code": 152,
+      "behind": 650,
+      "head": "e29aa6b15bb8344ace87fde830acd4dd819cd372",
+      "latest": "update DB",
+      "code": 153,
       "kind": "perf+fix+compat+feature",
       "why": [
         "Write cache files whole and age them by their last write (#3432)",
-        "Fix restart losing quotes around arguments that contain spaces (#3488)",
-        "Fix node (recreate): pass node object to connect(), not its id (#3443)"
+        "Fix failure answers, console messages and settings (#3543)",
+        "Fix git_exe, .git/config reading, the commit and submodules of a node pack and an update whose git step fails (#3552)"
       ]
     },
     "Kosinkadink/ComfyUI-VideoHelperSuite": {
