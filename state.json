@@ -292,17 +292,17 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "a115f14c9b02",
-    "head_date": "2026-12-23T11:50:09Z",
-    "head_msg": "Register asset management feature flags (#18343)",
-    "release": "v0.49.0",
-    "release_date": "2026-12-15T01:20:26Z",
-    "release_name": "v0.49.0"
+    "head": "d51e0b502e35",
+    "head_date": "2026-12-24T08:39:10Z",
+    "head_msg": "Skip frontend prereleases without dist.zip (#17462)",
+    "release": "v0.50.0",
+    "release_date": "2026-12-23T23:44:35Z",
+    "release_name": "v0.50.0"
   },
   "gh/workflow-templates": {
-    "head": "7ee25ce4459f",
-    "head_date": "2026-12-23T12:52:56Z",
-    "head_msg": "Official Kandinsky Lab fix — enable RGB tiling by default for ImageSR Original 4B (#1631)",
+    "head": "0b7d926a3ea5",
+    "head_date": "2026-12-24T12:49:04Z",
+    "head_msg": "ci(ccc): sync template metadata to the Content Catalog as drafts (#1444)",
     "release": "v0.11.145",
     "release_date": "2026-12-22T18:55:00Z",
     "release_name": "v0.11.145",
@@ -349,16 +349,16 @@
     "sha256": "d06288fca93cc3e7"
   },
   "doc/minimax-api": {
-    "bytes": 298903,
-    "sha256": "a6f3e82a82fe5e01"
+    "bytes": 289597,
+    "sha256": "f3040c713335ad51"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
       "pinned": "d47c93461903",
-      "behind": 687,
-      "head": "9692e46d79d977644dd6535de2ba1479e4f751bc",
+      "behind": 697,
+      "head": "6a528bb145d645768aa6c1bba64712a9d2e0116e",
       "latest": "update DB",
-      "code": 158,
+      "code": 159,
       "kind": "fix+compat+feature",
       "why": [
         "Do not install a URL requirement again at startup when it is installed, and install it by force on a fix (#3578)",
