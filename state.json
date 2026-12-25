@@ -292,9 +292,9 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "d51e0b502e35",
-    "head_date": "2026-12-24T08:39:10Z",
-    "head_msg": "Skip frontend prereleases without dist.zip (#17462)",
+    "head": "9d14e3326bcb",
+    "head_date": "2026-12-25T07:59:19Z",
+    "head_msg": "[Partner Nodes] fix: poll Topaz, HitPaw and HappyWan videos for 4h (#18669)",
     "release": "v0.50.0",
     "release_date": "2026-12-23T23:44:35Z",
     "release_name": "v0.50.0"
@@ -324,12 +324,12 @@
     "release_name": "v2.2.0-windows.post6"
   },
   "gh/h3-motion-context": {
-    "head": "a3dcceab0329",
-    "head_date": "2026-12-12T20:43:38Z",
-    "head_msg": "Require a bug report form so issues cannot be opened blank.",
-    "release": "v0.9.3",
-    "release_date": "2026-12-10T05:59:42Z",
-    "release_name": "v0.9.3 - Chain Upscale keeps the model in RAM with Dynamic VRAM"
+    "head": "4f4771ddfe5b",
+    "head_date": "2026-12-25T08:03:26Z",
+    "head_msg": "1.0.0: Nexus and Story, one-node chaining, sharpening.",
+    "release": "v1.0.0",
+    "release_date": "2026-12-25T08:04:08Z",
+    "release_name": "v1.0.0 - Nexus and Story, one-node chaining, sharpening"
   },
   "gh/h3-turbo": {
     "head": "4274783a23af",
@@ -349,16 +349,16 @@
     "sha256": "d06288fca93cc3e7"
   },
   "doc/minimax-api": {
-    "bytes": 289597,
-    "sha256": "f3040c713335ad51"
+    "bytes": 298903,
+    "sha256": "744e7c67ceaf34c0"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
       "pinned": "d47c93461903",
-      "behind": 697,
-      "head": "6a528bb145d645768aa6c1bba64712a9d2e0116e",
+      "behind": 706,
+      "head": "84cabe99f46bec114a5cf205fa1431ab0b56d4eb",
       "latest": "update DB",
-      "code": 159,
+      "code": 164,
       "kind": "fix+compat+feature",
       "why": [
         "Do not install a URL requirement again at startup when it is installed, and install it by force on a fix (#3578)",
