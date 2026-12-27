@@ -292,9 +292,9 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "42fcf290e59d",
-    "head_date": "2026-12-25T18:41:44Z",
-    "head_msg": "Add RAVU as one of the standard upscaling methods. (#18674)",
+    "head": "3640a9fa3db7",
+    "head_date": "2026-12-27T00:11:51Z",
+    "head_msg": "Switch lanczos to use pytorch code when present instead of pillow. (#18696)",
     "release": "v0.50.0",
     "release_date": "2026-12-23T23:44:35Z",
     "release_name": "v0.50.0"
@@ -324,12 +324,12 @@
     "release_name": "v2.2.0-windows.post6"
   },
   "gh/h3-motion-context": {
-    "head": "4f4771ddfe5b",
-    "head_date": "2026-12-25T08:03:26Z",
-    "head_msg": "1.0.0: Nexus and Story, one-node chaining, sharpening.",
-    "release": "v1.0.0",
-    "release_date": "2026-12-25T08:04:08Z",
-    "release_name": "v1.0.0 - Nexus and Story, one-node chaining, sharpening"
+    "head": "24532c95a614",
+    "head_date": "2026-12-27T09:12:58Z",
+    "head_msg": "1.1.0: Live preview, smaller reference copies, picture-file check.",
+    "release": "v1.1.0",
+    "release_date": "2026-12-27T09:13:12Z",
+    "release_name": "v1.1.0 - Live preview, smaller reference copies, picture-file check"
   },
   "gh/h3-turbo": {
     "head": "4274783a23af",
