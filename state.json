@@ -292,9 +292,9 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "3640a9fa3db7",
-    "head_date": "2026-12-27T00:11:51Z",
-    "head_msg": "Switch lanczos to use pytorch code when present instead of pillow. (#18696)",
+    "head": "f0c5e28f8d8e",
+    "head_date": "2026-12-28T09:35:56Z",
+    "head_msg": "[Partner Nodes] fix(Tencent): return GLB from Hy3D 3D Part and add Polygen Mesh 3.0 (#18660)",
     "release": "v0.50.0",
     "release_date": "2026-12-23T23:44:35Z",
     "release_name": "v0.50.0"
@@ -324,12 +324,12 @@
     "release_name": "v2.2.0-windows.post6"
   },
   "gh/h3-motion-context": {
-    "head": "24532c95a614",
-    "head_date": "2026-12-27T09:12:58Z",
-    "head_msg": "1.1.0: Live preview, smaller reference copies, picture-file check.",
-    "release": "v1.1.0",
-    "release_date": "2026-12-27T09:13:12Z",
-    "release_name": "v1.1.0 - Live preview, smaller reference copies, picture-file check"
+    "head": "43e3714f3076",
+    "head_date": "2026-12-28T03:28:07Z",
+    "head_msg": "1.1.2: Keep the model in RAM on 24 GB and 32 GB+.",
+    "release": "v1.1.2",
+    "release_date": "2026-12-28T03:28:21Z",
+    "release_name": "v1.1.2 - Keep the model in RAM on 24 GB and 32 GB+"
   },
   "gh/h3-turbo": {
     "head": "4274783a23af",
@@ -350,7 +350,7 @@
   },
   "doc/minimax-api": {
     "bytes": 298903,
-    "sha256": "6c824f182d943526"
+    "sha256": "b42f5e94ab75094b"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
