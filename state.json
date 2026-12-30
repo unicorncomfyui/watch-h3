@@ -292,9 +292,9 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "cf82f2ac9899",
-    "head_date": "2026-12-28T20:04:46Z",
-    "head_msg": "Make GetImageSize work with images and masks. (#18719)",
+    "head": "b1236404b554",
+    "head_date": "2026-12-29T20:35:18Z",
+    "head_msg": "Make Morphology node work on masks. (#18748)",
     "release": "v0.50.0",
     "release_date": "2026-12-23T23:44:35Z",
     "release_name": "v0.50.0"
@@ -324,12 +324,12 @@
     "release_name": "v2.2.0-windows.post6"
   },
   "gh/h3-motion-context": {
-    "head": "e75ffd3981c1",
-    "head_date": "2026-12-28T21:43:58Z",
-    "head_msg": "1.2.0: Online services, reference size, Story node Describe.",
-    "release": "v1.2.0",
-    "release_date": "2026-12-28T21:44:15Z",
-    "release_name": "v1.2.0 - Online services, reference size, Story node Describe"
+    "head": "99e37c7905cb",
+    "head_date": "2026-12-30T01:28:03Z",
+    "head_msg": "1.3.0: Time lyrics, lyrics on the audio track, more room in full screen, new Help.",
+    "release": "v1.3.0",
+    "release_date": "2026-12-30T01:28:22Z",
+    "release_name": "1.3.0"
   },
   "gh/h3-turbo": {
     "head": "4274783a23af",
@@ -337,12 +337,12 @@
     "head_msg": "Merge pull request #16 from afkaf/main"
   },
   "gh/h3-spectrum": {
-    "head": "7df883bb2361",
-    "head_date": "2026-11-10T19:23:01Z",
-    "head_msg": "Release Spectrum MiniMax H3 v0.2.30",
-    "release": "v0.2.30",
-    "release_date": "2026-11-10T19:26:32Z",
-    "release_name": "Spectrum MiniMax H3 v0.2.30"
+    "head": "578143d2021b",
+    "head_date": "2026-12-29T15:03:16Z",
+    "head_msg": "Release Spectrum MiniMax H3 v0.2.31",
+    "release": "v0.2.31",
+    "release_date": "2026-12-29T15:06:08Z",
+    "release_name": "Spectrum MiniMax H3 v0.2.31"
   },
   "doc/comfyui-h3": {
     "bytes": 20087,
@@ -350,19 +350,19 @@
   },
   "doc/minimax-api": {
     "bytes": 298656,
-    "sha256": "950be8ac50f75305"
+    "sha256": "c2b1c2c0a569ed0a"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
       "pinned": "d47c93461903",
-      "behind": 779,
-      "head": "3997dcdeaa4ddf24addeb7f71f1c8ef7a8fee760",
+      "behind": 810,
+      "head": "69abf1dca5ac3b911c66980f61e408b5174b7300",
       "latest": "update DB",
       "code": 165,
       "kind": "fix+compat+feature",
       "why": [
         "Fix pip_auto_fix.list running pip install with no package (#3775)",
-        "The test of the install-denial messages checks the loopback requirement (#3216)",
+        "Merge pull request #3833 from LuxoreLLC/fix/hidream-e1-models",
         "Clarify FLiTo BF16 GPU requirement"
       ]
     },
