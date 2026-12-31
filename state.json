@@ -292,9 +292,9 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "b1236404b554",
-    "head_date": "2026-12-29T20:35:18Z",
-    "head_msg": "Make Morphology node work on masks. (#18748)",
+    "head": "507b58302b1a",
+    "head_date": "2026-12-31T09:47:44Z",
+    "head_msg": "Update PyTorch installation commands for CUDA and ROCm (#18784)",
     "release": "v0.50.0",
     "release_date": "2026-12-23T23:44:35Z",
     "release_name": "v0.50.0"
@@ -349,16 +349,16 @@
     "sha256": "d06288fca93cc3e7"
   },
   "doc/minimax-api": {
-    "bytes": 298656,
-    "sha256": "c2b1c2c0a569ed0a"
+    "bytes": 299997,
+    "sha256": "b0b9a1d70dd1ca0d"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
       "pinned": "d47c93461903",
-      "behind": 810,
-      "head": "69abf1dca5ac3b911c66980f61e408b5174b7300",
-      "latest": "update DB",
-      "code": 165,
+      "behind": 820,
+      "head": "fb8df40cf12f069e829b074825450f7a632862ab",
+      "latest": "fix: use the registered CNR id case for typed node names (#3844)",
+      "code": 170,
       "kind": "fix+compat+feature",
       "why": [
         "Fix pip_auto_fix.list running pip install with no package (#3775)",
