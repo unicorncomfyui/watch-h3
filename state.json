@@ -292,9 +292,9 @@
     "file:skills/h3-prompt-writing/SKILL.md": "b6d9b2839384"
   },
   "gh/comfyui": {
-    "head": "507b58302b1a",
-    "head_date": "2026-12-31T09:47:44Z",
-    "head_msg": "Update PyTorch installation commands for CUDA and ROCm (#18784)",
+    "head": "0aa03ca6f28b",
+    "head_date": "2027-01-01T10:42:43Z",
+    "head_msg": "[Partner Nodes] feat(Tencent): add Hy3D UV 4.0 node (#18794)",
     "release": "v0.50.0",
     "release_date": "2026-12-23T23:44:35Z",
     "release_name": "v0.50.0"
@@ -324,12 +324,12 @@
     "release_name": "v2.2.0-windows.post6"
   },
   "gh/h3-motion-context": {
-    "head": "99e37c7905cb",
-    "head_date": "2026-12-30T01:28:03Z",
-    "head_msg": "1.3.0: Time lyrics, lyrics on the audio track, more room in full screen, new Help.",
-    "release": "v1.3.0",
-    "release_date": "2026-12-30T01:28:22Z",
-    "release_name": "1.3.0"
+    "head": "a985759ffa1d",
+    "head_date": "2027-01-01T04:13:34Z",
+    "head_msg": "1.4.0: Saved voices, a prompt for every clip, a steer for every clip, Story dialogue fixes.",
+    "release": "v1.4.0",
+    "release_date": "2027-01-01T04:14:02Z",
+    "release_name": "v1.4.0 - Saved voices, a prompt for every clip, a steer for every clip, Story dialogue fixes."
   },
   "gh/h3-turbo": {
     "head": "4274783a23af",
@@ -349,21 +349,21 @@
     "sha256": "d06288fca93cc3e7"
   },
   "doc/minimax-api": {
-    "bytes": 299997,
-    "sha256": "b0b9a1d70dd1ca0d"
+    "bytes": 290691,
+    "sha256": "ac2729373f5827a7"
   },
   "pins/pod-comfyui-h3": {
     "Comfy-Org/ComfyUI-Manager": {
       "pinned": "d47c93461903",
-      "behind": 820,
-      "head": "fb8df40cf12f069e829b074825450f7a632862ab",
-      "latest": "fix: use the registered CNR id case for typed node names (#3844)",
-      "code": 170,
-      "kind": "fix+compat+feature",
+      "behind": 826,
+      "head": "e6cf02f9e0d5deb1f771cb1ee328b959847877fc",
+      "latest": "feat: show installed date in the custom nodes list (#3849)",
+      "code": 173,
+      "kind": "perf+fix+compat+feature",
       "why": [
+        "fix: say the registry cache was never downloaded in cache mode (#3852)",
         "Fix pip_auto_fix.list running pip install with no package (#3775)",
-        "Merge pull request #3833 from LuxoreLLC/fix/hidream-e1-models",
-        "Clarify FLiTo BF16 GPU requirement"
+        "Merge pull request #3833 from LuxoreLLC/fix/hidream-e1-models"
       ]
     },
     "Kosinkadink/ComfyUI-VideoHelperSuite": {
